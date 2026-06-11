@@ -1,3 +1,5 @@
+### 👇 You should see an image here! 👇
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="/dark.png">
   <source media="(prefers-color-scheme: light)" srcset="/light.png">
